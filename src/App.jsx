@@ -1,3 +1,4 @@
+
 import {
   Mail,
   ArrowUpRight,
@@ -58,6 +59,14 @@ function App() {
 
   const certifications = [
     { name: "Cloud Computing", provider: "NPTEL" },
+    {
+      name: "Cloud Computing and Internet of Things",
+      provider: "Certification",
+    },
+    {
+      name: "Computational Skills with Vedic Mathematics",
+      provider: "Certification",
+    },
     { name: "MERN Stack", provider: "ExcelR" },
     { name: "React.js", provider: "ExcelR" },
     { name: "MongoDB Basics for Students", provider: "MongoDB" },
