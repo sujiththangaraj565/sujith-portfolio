@@ -9,6 +9,7 @@ import {
   Menu,
   X,
   Download,
+  BriefcaseBusiness,
 } from "lucide-react";
 
 import { useState } from "react";
@@ -101,6 +102,7 @@ function App() {
             <a href="#about" onClick={closeMenu}>About</a>
             <a href="#skills" onClick={closeMenu}>Skills</a>
             <a href="#projects" onClick={closeMenu}>Projects</a>
+            <a href="#internship" onClick={closeMenu}>Internship</a>
             <a href="#certifications" onClick={closeMenu}>Certifications</a>
             <a href="#education" onClick={closeMenu}>Education</a>
             <a href="#contact" onClick={closeMenu}>Contact</a>
@@ -321,6 +323,31 @@ function App() {
         </div>
       </section>
 
+      {/* Internship Section */}
+      <section className="section internship-section" id="internship">
+        <div className="section-heading">
+          <span className="section-label">MY PROFESSIONAL EXPERIENCE</span>
+          <h2>My <span>Internship</span></h2>
+          <p>Practical learning experiences and industry exposure.</p>
+        </div>
+
+        <div className="certifications-grid">
+          <div className="certification-card">
+            <div className="certification-number">01</div>
+
+            <div>
+              <BriefcaseBusiness size={24} />
+              <h3>Online Internship</h3>
+              <p>Crackone Technologies</p>
+              <p>
+                Gaining practical exposure and improving technical
+                knowledge through internship learning.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section certifications-section" id="certifications">
         <div className="section-heading">
           <span className="section-label">MY LEARNING JOURNEY</span>
@@ -420,28 +447,28 @@ function App() {
             </div>
 
             <div className="timeline-content">
-              <span className="timeline-date">2017 – 2021</span>
-              <h3>Scout Rajya Puraskar Award</h3>
-              <p>Served as a Scout Boy</p>
+              <span className="timeline-date">2024</span>
+              <h3>Second Place – 12th Public Examination</h3>
+              <p>Sengunthar Higher Secondary School, Erode</p>
               <p className="timeline-description">
-                Received the Scout Rajya Puraskar Award for participation
-                and service as a Scout Boy.
+                Secured Second Place in the 12th Public Examination
+                with a score of 565/600.
               </p>
             </div>
           </div>
 
           <div className="timeline-item">
             <div className="timeline-icon">
-              <Code2 />
+              <GraduationCap />
             </div>
 
             <div className="timeline-content">
-              <span className="timeline-date">Internship</span>
-              <h3>Online Internship</h3>
-              <p>Crackone Technologies</p>
+              <span className="timeline-date">2017 – 2021</span>
+              <h3>Scout Rajya Puraskar Award</h3>
+              <p>Served as a Scout Boy</p>
               <p className="timeline-description">
-                Gaining practical exposure and improving technical
-                knowledge through internship learning.
+                Received the Scout Rajya Puraskar Award for participation
+                and service as a Scout Boy.
               </p>
             </div>
           </div>
