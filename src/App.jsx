@@ -1,4 +1,3 @@
-
 import {
   Mail,
   ArrowUpRight,
@@ -26,30 +25,35 @@ function App() {
     "Express.js",
     "MongoDB",
     "Java",
-    "Git",
-    "GitHub",
     "Cloud Computing",
     "Prompt Engineering",
   ];
 
   const projects = [
-   {
-  title: "Grocery Kadai",
-  category: "Full Stack Web Application",
-  description:
-    "A grocery shopping application with product browsing, user authentication, shopping cart functionality and database connectivity.",
-  tech: ["React", "Node.js", "MongoDB"],
-  link: "https://github.com/sujiththangaraj565/grocery-kadai",
-},
-
-{
-  title: "Developer Portfolio",
-  category: "Personal Website",
-  description:
-    "A responsive personal portfolio website showcasing my technical skills, projects and career interests.",
-  tech: ["React", "CSS", "Vite"],
-  link: "https://github.com/sujiththangaraj565/sujith-portfolio",
-},
+    {
+      title: "Grocery Kadai",
+      category: "Full Stack Web Application",
+      description:
+        "A grocery shopping application with product browsing, user authentication, shopping cart functionality and database connectivity.",
+      tech: ["React", "Node.js", "MongoDB"],
+      link: "https://github.com/sujiththangaraj565/grocery-kadai",
+    },
+    {
+      title: "Developer Portfolio",
+      category: "Personal Website",
+      description:
+        "A responsive personal portfolio website showcasing my technical skills, projects and career interests.",
+      tech: ["React", "CSS", "Vite"],
+      link: "https://github.com/sujiththangaraj565/sujith-portfolio",
+    },
+    {
+      title: "College Placement Management System",
+      category: "MERN Stack Web Application",
+      description:
+        "A placement management system prototype with student registration, admin approval, profile management, job listings, applications, interview scheduling and notifications.",
+      tech: ["React", "Node.js", "Express.js", "MongoDB"],
+      link: "https://github.com/sujiththangaraj565/College-Placement-System",
+    },
   ];
 
   const certifications = [
@@ -143,15 +147,28 @@ function App() {
           </div>
 
           <div className="social-links">
-            <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <a
+              href="https://github.com/sujiththangaraj565"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+            >
               <Code2 />
             </a>
 
-            <a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <a
+              href="https://www.linkedin.com/in/j-t-sujith-06754431b"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
               <Code2 />
             </a>
 
-            <a href="mailto:yourmail@example.com" aria-label="Email">
+            <a
+              href="mailto:sujiththangaraj5650@gmail.com"
+              aria-label="Email"
+            >
               <Mail />
             </a>
           </div>
@@ -254,7 +271,9 @@ function App() {
           {projects.map((project, index) => (
             <div className="project-card" key={project.title}>
               <div className="project-top">
-                <span className="project-number">0{index + 1}</span>
+                <span className="project-number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
 
                 <a
                   href={project.link}
@@ -354,21 +373,22 @@ function App() {
               </p>
             </div>
           </div>
-          <div className="timeline-item">
-  <div className="timeline-icon">
-    <Code2 />
-  </div>
 
-  <div className="timeline-content">
-    <span className="timeline-date">Leadership</span>
-    <h3>Executive Member – Cyber Crews Association '25</h3>
-    <p>Department of Computer Science, Kongu Arts and Science College</p>
-    <p className="timeline-description">
-      Served as an Executive Member, contributing to association activities
-      and departmental initiatives.
-    </p>
-  </div>
-</div>
+          <div className="timeline-item">
+            <div className="timeline-icon">
+              <Code2 />
+            </div>
+
+            <div className="timeline-content">
+              <span className="timeline-date">Leadership</span>
+              <h3>Executive Member – Cyber Crews Association '25</h3>
+              <p>Department of Computer Science, Kongu Arts and Science College</p>
+              <p className="timeline-description">
+                Served as an Executive Member, contributing to association
+                activities and departmental initiatives.
+              </p>
+            </div>
+          </div>
 
           <div className="timeline-item">
             <div className="timeline-icon">
@@ -384,20 +404,22 @@ function App() {
               </p>
             </div>
           </div>
-          <div className="timeline-item">
-  <div className="timeline-icon">
-    <GraduationCap />
-  </div>
 
-  <div className="timeline-content">
-    <span className="timeline-date">2017 – 2021</span>
-    <h3>Scout Rajya Puraskar Award</h3>
-    <p>Served as a Scout Boy</p>
-    <p className="timeline-description">
-      Received the Scout Rajya Puraskar Award for participation and service as a Scout Boy.
-    </p>
-  </div>
-</div>
+          <div className="timeline-item">
+            <div className="timeline-icon">
+              <GraduationCap />
+            </div>
+
+            <div className="timeline-content">
+              <span className="timeline-date">2017 – 2021</span>
+              <h3>Scout Rajya Puraskar Award</h3>
+              <p>Served as a Scout Boy</p>
+              <p className="timeline-description">
+                Received the Scout Rajya Puraskar Award for participation
+                and service as a Scout Boy.
+              </p>
+            </div>
+          </div>
 
           <div className="timeline-item">
             <div className="timeline-icon">
@@ -417,49 +439,47 @@ function App() {
         </div>
       </section>
 
-     
-<section className="section contact-section" id="contact">
-  <div className="contact-box">
-    <span className="section-label">LET'S CONNECT</span>
+      <section className="section contact-section" id="contact">
+        <div className="contact-box">
+          <span className="section-label">LET'S CONNECT</span>
 
-    <h2>
-      Have an opportunity?
-      <br />
-      <span>Let's talk.</span>
-    </h2>
+          <h2>
+            Have an opportunity?
+            <br />
+            <span>Let's talk.</span>
+          </h2>
 
-    <p>
-      I'm interested in internships, fresher opportunities,
-      collaborations and exciting development projects.
-    </p>
+          <p>
+            I'm interested in internships, fresher opportunities,
+            collaborations and exciting development projects.
+          </p>
 
-    <a
-      href="mailto:sujiththangaraj5650@gmail.com"
-      className="primary-button"
-    >
-      Send Me an Email <Mail size={17} />
-    </a>
+          <a
+            href="mailto:sujiththangaraj5650@gmail.com"
+            className="primary-button"
+          >
+            Send Me an Email <Mail size={17} />
+          </a>
 
-    <div className="contact-socials">
-      <a
-        href="https://github.com/sujiththangaraj565"
-        target="_blank"
-        rel="noreferrer"
-      >
-        GitHub
-      </a>
+          <div className="contact-socials">
+            <a
+              href="https://github.com/sujiththangaraj565"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
 
-      <a
-        href="https://www.linkedin.com/in/j-t-sujith-06754431b"
-        target="_blank"
-        rel="noreferrer"
-      >
-        LinkedIn
-      </a>
-    </div>
-  </div>
-</section>
-
+            <a
+              href="https://www.linkedin.com/in/j-t-sujith-06754431b"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
 
       <footer className="footer">
         <a href="#home" className="logo">
